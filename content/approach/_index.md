@@ -1,3 +1,0 @@
----
-title: "Onze specifieke aanpak"
----
