@@ -1,2 +1,0 @@
-{{ $i := sub .position 1 }}{{ $pages := .pages }}
-<nav class="course-pagination" aria-label="Cursusnavigatie">{{ if gt $i 0 }}{{ $prev := index $pages (sub $i 1) }}<a class="prev" rel="prev" href="{{ $prev.RelPermalink }}">← Vorige: {{ $prev.Title }}</a>{{ end }}{{ if lt (add $i 1) (len $pages) }}{{ $next := index $pages (add $i 1) }}<a class="next" rel="next" href="{{ $next.RelPermalink }}">Volgende: {{ $next.Title }} →</a>{{ end }}</nav>
