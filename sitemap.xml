@@ -4,6 +4,10 @@
   <url>
     <loc>http://localhost:1313/academy/ai-voor-beginners/</loc>
   </url><url>
+    <loc>http://localhost:1313/academy/effectief-prompten/</loc>
+  </url><url>
+    <loc>http://localhost:1313/academy/generatieve-ai-op-de-werkvloer/</loc>
+  </url><url>
     <loc>http://localhost:1313/applications/slimmer-zoeken-in-beeldarchieven/</loc>
   </url><url>
     <loc>http://localhost:1313/applications/documentassistent-interne-kennis/</loc>
@@ -23,10 +27,6 @@
     <loc>http://localhost:1313/applications/</loc>
   </url><url>
     <loc>http://localhost:1313/contact/</loc>
-  </url><url>
-    <loc>http://localhost:1313/academy/effectief-prompten/</loc>
-  </url><url>
-    <loc>http://localhost:1313/academy/generatieve-ai-op-de-werkvloer/</loc>
   </url><url>
     <loc>http://localhost:1313/approach/</loc>
   </url>

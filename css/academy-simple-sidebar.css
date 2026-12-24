@@ -1,0 +1,26 @@
+/* Separate short-form sidebar; no course navigation or active markers. */
+.side.simple-academy-sidebar{position:sticky;top:22px}
+.side.simple-academy-sidebar .simple-academy-toc a,
+.side.simple-academy-sidebar .simple-academy-toc a:first-child,
+.side.simple-academy-sidebar .simple-academy-toc a:visited,
+.side.simple-academy-sidebar .simple-academy-toc a[aria-current],
+.side.simple-academy-sidebar .simple-academy-toc a.active{
+ color:#34435b!important;background:transparent!important;
+ border:0!important;border-left:0!important;box-shadow:none!important;
+ text-decoration:none;font-weight:400;
+}
+.side.simple-academy-sidebar .simple-academy-toc a::before,
+.side.simple-academy-sidebar .simple-academy-toc a::after{content:none!important;display:none!important;border:0!important}
+.side.simple-academy-sidebar .simple-academy-toc a:hover{color:#0b1b34!important;text-decoration:underline}
+.side.simple-academy-sidebar .simple-academy-toc ul{list-style:none;margin:0;padding:0}
+.side.simple-academy-sidebar .simple-academy-toc li{margin:0;padding:0;border:0!important}
+.side.simple-academy-sidebar .simple-academy-toc li::before{content:none!important}
+@media(max-width:800px){.side.simple-academy-sidebar{position:static}}
+
+/* One moving grey highlight, no orange border or text. */
+.side.simple-academy-sidebar .simple-academy-toc a[aria-current="location"]{
+ background:#e8ecf1!important;color:#34435b!important;border:0!important;
+ border-left:0!important;box-shadow:none!important;border-radius:5px;font-weight:600;
+}
+.side.simple-academy-sidebar .simple-academy-toc a[aria-current="location"]::before,
+.side.simple-academy-sidebar .simple-academy-toc a[aria-current="location"]::after{content:none!important;display:none!important}
